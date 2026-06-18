@@ -11,12 +11,11 @@ Users can register with their email, name, and password through a simple UI. Dat
 # Live Docker Image
 
 Docker Hub Image:
-`your-dockerhub-username/registration-app-node:latest`
-
+`[hijaab/registration-app-node-mongo](https://hub.docker.com/r/hijaab/registration-app-node-mongo)`
 Pull it using:
 
 ```bash id="r1"
-docker pull your-dockerhub-username/registration-app-node:latest
+docker pull hijaab/registration-app-node-mongo:latest
 ```
 
 ---
@@ -53,7 +52,7 @@ registration-app-node-mongo/
 ### Clone the repository
 
 ```bash id="r2"
-git clone https://github.com/your-username/registration-app-node-mongo.git
+git clone https://github.com/hijaab/registration-app-node-mongo.git
 cd registration-app-node-mongo
 ```
 
@@ -82,7 +81,7 @@ docker-compose up -d
 If you only want the app:
 
 ```bash id="r4"
-docker run -p 5050:5050 your-dockerhub-username/registration-app-node:latest
+docker run -p 5050:5050 hijaab/registration-app-node-mongo:latest
 ```
 
 ---
